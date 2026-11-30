@@ -109,12 +109,18 @@ screens moved across one at a time.
 
 ## Status
 
-In production, used daily by the agency's sales team. Actively developed —
-recent work covers the booking module, agent-wise filtering and SEO schema on
-the public site.
+In production, used daily by the agency's sales team, and actively developed.
+
+**Recent releases (Nov 2026)**
+- Retention: an upcoming-birthdays list with one-click wish emails.
+- Agent alerts for customers with missing details.
+- A marketing dashboard with lead-source analytics for admins.
+- A Web Leads → Bookings hand-off with lead status kept in sync with the booking.
+
+Delivery runs on a shared tracker: **185 work items logged, 159 shipped (86%)**.
 
 ---
 
-*Built by [Growth100x](https://growth100x.in). If you run a travel agency, a
+*Built by [Growth100X](https://growth100x.com). If you run a travel agency, a
 clinic or any business where leads arrive from ads and have to be worked by
-people, this is the shape of system I build.*
+people, this is the shape of system I build.* Contact: [sumit@growth100x.in](mailto:sumit@growth100x.in)
