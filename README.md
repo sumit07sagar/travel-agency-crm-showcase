@@ -116,6 +116,10 @@ In production, used daily by the agency's sales team, and actively developed.
 - Agent alerts for customers with missing details.
 - A marketing dashboard with lead-source analytics for admins.
 - A Web Leads → Bookings hand-off with lead status kept in sync with the booking.
+- **Ad platforms wired to the CRM:** Google Ads and Meta Ads receive Website Lead, Qualified Lead and Booking Sold events with values, and Meta builds lookalikes from sold customers.
+- **AI auto-calling:** every new lead is called within minutes, agent first with an AI voice agent as backup.
+
+**November 2026 outcome:** 402 leads (+107% month on month), cost per lead −33%, 78% of ad leads moved into Bookings.
 
 Delivery runs on a shared tracker: **185 work items logged, 159 shipped (86%)**.
 
